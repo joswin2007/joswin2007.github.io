@@ -9,25 +9,42 @@
     <!-- Inter font from Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <style>
         body {
             font-family: 'Inter', sans-serif;
             background-color: #f3f4f6;
             color: #1f2937;
+            transition: background-color 0.3s, color 0.3s;
+        }
+        body.dark {
+            background-color: #121212;
+            color: #e0e0e0;
+        }
+        .text-gradient {
+            background: linear-gradient(90deg, #6b46c1, #a356e4);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .dark .text-gradient {
+            background: linear-gradient(90deg, #a356e4, #8b5cf6);
         }
     </style>
 </head>
-<body class="bg-gray-100 dark:bg-gray-900 text-gray-900 dark:text-gray-100 transition-colors duration-300">
+<body class="bg-gray-100 dark:bg-gray-900 text-gray-900 dark:text-gray-100 transition-colors duration-500">
 
     <!-- Header and Navigation -->
-    <header class="sticky top-0 z-50 bg-white/80 dark:bg-gray-800/80 backdrop-blur-md shadow-sm">
+    <header class="sticky top-0 z-50 bg-white/80 dark:bg-gray-800/80 backdrop-blur-md shadow-lg">
         <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
-            <a href="#about" class="text-xl font-bold text-gray-900 dark:text-gray-100">Joswin Davis</a>
-            <div class="flex space-x-4 md:space-x-8">
-                <a href="#experience" class="text-sm font-medium hover:text-indigo-600 transition-colors duration-200">Experience</a>
-                <a href="#skills" class="text-sm font-medium hover:text-indigo-600 transition-colors duration-200">Skills</a>
-                <a href="#contact" class="text-sm font-medium hover:text-indigo-600 transition-colors duration-200">Contact</a>
+            <a href="#about" class="text-2xl font-extrabold text-gradient">JD.</a>
+            <div class="flex items-center space-x-4 md:space-x-8">
+                <a href="#experience" class="text-sm font-medium hover:text-purple-600 dark:hover:text-purple-400 transition-colors duration-200">Experience</a>
+                <a href="#skills" class="text-sm font-medium hover:text-purple-600 dark:hover:text-purple-400 transition-colors duration-200">Skills</a>
+                <a href="#contact" class="text-sm font-medium hover:text-purple-600 dark:hover:text-purple-400 transition-colors duration-200">Contact</a>
+                <button id="theme-toggle" class="p-2 rounded-full hover:bg-gray-200 dark:hover:bg-gray-700 transition-colors duration-300">
+                    <svg id="sun-icon" class="w-5 h-5 text-gray-800 dark:text-gray-200" fill="currentColor" viewBox="0 0 20 20"><path d="M10 2a1 1 0 011 1v1a1 1 0 01-2 0V3a1 1 0 011-1zm4.336 2.664l.707-.707a1 1 0 011.414 1.414l-.707.707a1 1 0 01-1.414-1.414zm-8.672 0a1 1 0 011.414 0l.707.707a1 1 0 01-1.414 1.414l-.707-.707a1 1 0 010-1.414zM16 10a1 1 0 011-1h1a1 1 0 010 2h-1a1 1 0 01-1-1zm-15 0a1 1 0 011-1h1a1 1 0 010 2H2a1 1 0 01-1-1zm10.336 4.336l.707.707a1 1 0 01-1.414 1.414l-.707-.707a1 1 0 011.414-1.414zm-8.672 0a1 1 0 011.414 0l.707.707a1 1 0 01-1.414 1.414l-.707-.707a1 1 0 010-1.414zM10 15a1 1 0 011 1v1a1 1 0 01-2 0v-1a1 1 0 011-1zM5 10a5 5 0 1110 0 5 5 0 01-10 0z"></path></svg>
+                    <svg id="moon-icon" class="w-5 h-5 text-gray-800 dark:text-gray-200 hidden" fill="currentColor" viewBox="0 0 20 20"><path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path></svg>
+                </button>
             </div>
         </nav>
     </header>
@@ -37,120 +54,106 @@
         <!-- About Section -->
         <section id="about" class="flex flex-col md:flex-row items-center justify-center min-h-[calc(100vh-8rem)] text-center md:text-left pt-20 md:pt-0">
             <div class="md:w-1/2 md:pr-12">
-                <p class="text-sm uppercase font-semibold text-indigo-600 mb-2 tracking-wide">Hello, I'm Joswin Davis</p>
+                <p class="text-sm uppercase font-semibold text-purple-600 dark:text-purple-400 mb-2 tracking-wide">Hello, I'm Joswin Davis</p>
                 <h1 class="text-4xl md:text-5xl lg:text-6xl font-extrabold leading-tight text-gray-900 dark:text-gray-100 mb-4">
-                    Passionate <br>Software Developer
+                    Passionate <br><span class="text-gradient font-black">Software Developer</span>
                 </h1>
                 <p class="text-base md:text-lg text-gray-600 dark:text-gray-400 mb-6 max-w-xl mx-auto md:mx-0">
-                    With 4 years of hands-on experience in various tech stacks, specializing in <span class="text-indigo-600 font-semibold">cybersecurity</span> and <span class="text-indigo-600 font-semibold">cloud</span> solutions. I'm from Anthikad and I love building robust and scalable applications.
+                    With 4 years of hands-on experience in various tech stacks, specializing in **cybersecurity** and **cloud** solutions. Originally from Anthikad, I love building robust and scalable applications.
                 </p>
                 <div class="flex justify-center md:justify-start space-x-4">
-                    <a href="#contact" class="px-6 py-3 rounded-full bg-indigo-600 text-white font-semibold shadow-md hover:bg-indigo-700 transition-colors duration-300">
+                    <a href="#contact" class="px-6 py-3 rounded-full bg-purple-600 text-white font-semibold shadow-xl hover:bg-purple-700 transition-colors duration-300 transform hover:scale-105">
                         Get in Touch
                     </a>
-                    <a href="#" class="px-6 py-3 rounded-full border-2 border-indigo-600 text-indigo-600 font-semibold hover:bg-indigo-600 hover:text-white transition-colors duration-300">
+                    <a href="#" class="px-6 py-3 rounded-full border-2 border-purple-600 text-purple-600 font-semibold hover:bg-purple-600 hover:text-white transition-colors duration-300 transform hover:scale-105">
                         Download CV
                     </a>
                 </div>
             </div>
             <div class="mt-8 md:mt-0 md:w-1/2 flex justify-center md:justify-end">
-                <img src="https://placehold.co/400x400/312e81/ffffff?text=JD" alt="Joswin Davis" class="rounded-full w-48 h-48 md:w-64 md:h-64 object-cover shadow-lg transform hover:scale-105 transition-transform duration-300 border-4 border-indigo-600">
+                <img src="https://placehold.co/400x400/8b5cf6/ffffff?text=JD" alt="Joswin Davis" class="rounded-full w-48 h-48 md:w-64 md:h-64 object-cover shadow-2xl transform hover:rotate-3 transition-transform duration-500 border-4 border-purple-600">
             </div>
         </section>
 
         <!-- Experience Section -->
         <section id="experience" class="py-16">
-            <h2 class="text-3xl font-bold text-center mb-12 text-gray-900 dark:text-gray-100">My Experience</h2>
+            <h2 class="text-3xl font-bold text-center mb-12 text-gradient">My Experience</h2>
             <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
                 <!-- Mock Project 1: Cloud Security -->
-                <div class="bg-white dark:bg-gray-800 p-8 rounded-lg shadow-lg border border-gray-200 dark:border-gray-700 hover:shadow-xl transition-shadow duration-300">
-                    <h3 class="text-xl font-bold text-indigo-600 mb-2">Cloud Security Platform</h3>
+                <div class="bg-white dark:bg-gray-800 p-8 rounded-xl shadow-lg border border-gray-200 dark:border-gray-700 hover:shadow-2xl transition-shadow duration-300 transform hover:-translate-y-2">
+                    <h3 class="text-xl font-bold text-purple-600 dark:text-purple-400 mb-2">Cloud Security Platform</h3>
                     <p class="text-sm text-gray-500 dark:text-gray-400 mb-4">Project | 2023 - Present</p>
                     <p class="text-gray-700 dark:text-gray-300">
-                        Developed a comprehensive cloud security monitoring and response platform for AWS and Azure.
-                        Implemented automated vulnerability scanning and threat detection using serverless architectures.
-                        This project involved extensive use of cloud APIs and security-as-code principles.
+                        Developed a comprehensive cloud security monitoring and response platform for AWS and Azure. Implemented automated vulnerability scanning and threat detection using serverless architectures. This project involved extensive use of cloud APIs and security-as-code principles.
                     </p>
                 </div>
                 <!-- Mock Project 2: Cybersecurity -->
-                <div class="bg-white dark:bg-gray-800 p-8 rounded-lg shadow-lg border border-gray-200 dark:border-gray-700 hover:shadow-xl transition-shadow duration-300">
-                    <h3 class="text-xl font-bold text-indigo-600 mb-2">Data Encryption Toolkit</h3>
+                <div class="bg-white dark:bg-gray-800 p-8 rounded-xl shadow-lg border border-gray-200 dark:border-gray-700 hover:shadow-2xl transition-shadow duration-300 transform hover:-translate-y-2">
+                    <h3 class="text-xl font-bold text-purple-600 dark:text-purple-400 mb-2">Data Encryption Toolkit</h3>
                     <p class="text-sm text-gray-500 dark:text-gray-400 mb-4">Project | 2021 - 2023</p>
                     <p class="text-gray-700 dark:text-gray-300">
-                        Engineered a secure data encryption toolkit for enterprise applications.
-                        Designed and implemented end-to-end encryption protocols and key management systems.
-                        Focused on compliance with industry standards and ensuring data integrity.
+                        Engineered a secure data encryption toolkit for enterprise applications. Designed and implemented end-to-end encryption protocols and key management systems. Focused on compliance with industry standards and ensuring data integrity.
                     </p>
                 </div>
             </div>
         </section>
 
         <!-- Skills Section -->
-        <section id="skills" class="py-16 bg-gray-200 dark:bg-gray-800 rounded-lg">
-            <h2 class="text-3xl font-bold text-center mb-12 text-gray-900 dark:text-gray-100">Technical Skills</h2>
-            <div class="flex flex-wrap justify-center gap-4 md:gap-8 max-w-4xl mx-auto">
-                <!-- Skill Category: Languages -->
-                <div class="bg-white dark:bg-gray-700 p-6 rounded-lg shadow-md border border-gray-300 dark:border-gray-600 transition-all duration-300 hover:scale-105">
-                    <h4 class="font-bold text-lg mb-2 text-indigo-600">Languages</h4>
-                    <ul class="text-sm text-gray-700 dark:text-gray-300 space-y-1">
-                        <li>Python</li>
-                        <li>JavaScript</li>
-                        <li>Java</li>
-                        <li>SQL</li>
-                    </ul>
+        <section id="skills" class="py-16 bg-white dark:bg-gray-800 rounded-lg">
+            <h2 class="text-3xl font-bold text-center mb-12 text-gradient">Technical Skills</h2>
+            <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-6 md:gap-8 max-w-4xl mx-auto">
+                <!-- Python -->
+                <div class="flex flex-col items-center bg-gray-100 dark:bg-gray-700 p-6 rounded-xl shadow-md transition-all duration-300 hover:scale-105 hover:bg-purple-50 dark:hover:bg-purple-900">
+                    <svg class="w-12 h-12 text-purple-600 dark:text-purple-400 mb-4" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.5a.5.5 0 01.5.5v12a.5.5 0 01-1 0V3a.5.5 0 01.5-.5zM6 13.5a.5.5 0 01.5.5v7a.5.5 0 01-1 0v-7a.5.5 0 01.5-.5zM18 13.5a.5.5 0 01.5.5v7a.5.5 0 01-1 0v-7a.5.5 0 01.5-.5zM3.5 16a.5.5 0 01.5.5v4a.5.5 0 01-1 0v-4a.5.5 0 01.5-.5zM20.5 16a.5.5 0 01.5.5v4a.5.5 0 01-1 0v-4a.5.5 0 01.5-.5zM12 1.5a.5.5 0 01.5.5v1a.5.5 0 01-1 0v-1a.5.5 0 01.5-.5zM6 12.5a.5.5 0 01.5.5v.5a.5.5 0 01-1 0v-.5a.5.5 0 01.5-.5zM18 12.5a.5.5 0 01.5.5v.5a.5.5 0 01-1 0v-.5a.5.5 0 01.5-.5z"></path></svg>
+                    <p class="font-semibold text-gray-800 dark:text-gray-200">Python</p>
                 </div>
-                <!-- Skill Category: Cloud -->
-                <div class="bg-white dark:bg-gray-700 p-6 rounded-lg shadow-md border border-gray-300 dark:border-gray-600 transition-all duration-300 hover:scale-105">
-                    <h4 class="font-bold text-lg mb-2 text-indigo-600">Cloud</h4>
-                    <ul class="text-sm text-gray-700 dark:text-gray-300 space-y-1">
-                        <li>AWS (S3, Lambda, EC2)</li>
-                        <li>Azure</li>
-                        <li>Cloud Security</li>
-                        <li>CI/CD</li>
-                    </ul>
+                <!-- Cybersecurity -->
+                <div class="flex flex-col items-center bg-gray-100 dark:bg-gray-700 p-6 rounded-xl shadow-md transition-all duration-300 hover:scale-105 hover:bg-purple-50 dark:hover:bg-purple-900">
+                    <svg class="w-12 h-12 text-purple-600 dark:text-purple-400 mb-4" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2a10 10 0 100 20 10 10 0 000-20zM12 4a8 8 0 110 16 8 8 0 010-16zM10.75 6.5a.75.75 0 01.75.75v5.5a.75.75 0 01-1.5 0v-5.5a.75.75 0 01.75-.75zM12 15a.75.75 0 01.75.75v.5a.75.75 0 01-1.5 0v-.5a.75.75 0 01.75-.75z"></path></svg>
+                    <p class="font-semibold text-gray-800 dark:text-gray-200">Cybersecurity</p>
                 </div>
-                <!-- Skill Category: Cybersecurity -->
-                <div class="bg-white dark:bg-gray-700 p-6 rounded-lg shadow-md border border-gray-300 dark:border-gray-600 transition-all duration-300 hover:scale-105">
-                    <h4 class="font-bold text-lg mb-2 text-indigo-600">Cybersecurity</h4>
-                    <ul class="text-sm text-gray-700 dark:text-gray-300 space-y-1">
-                        <li>Data Encryption</li>
-                        <li>Threat Detection</li>
-                        <li>Vulnerability Scanning</li>
-                        <li>Network Security</li>
-                    </ul>
+                <!-- Cloud Computing -->
+                <div class="flex flex-col items-center bg-gray-100 dark:bg-gray-700 p-6 rounded-xl shadow-md transition-all duration-300 hover:scale-105 hover:bg-purple-50 dark:hover:bg-purple-900">
+                    <svg class="w-12 h-12 text-purple-600 dark:text-purple-400 mb-4" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2c-4.418 0-8 3.582-8 8s3.582 8 8 8c.328 0 .653-.024.975-.072L15 19.5l3 3.5v-7.5l-3-3.5c-.328-.024-.653-.072-.975-.072zM12 4c-3.313 0-6 2.687-6 6s2.687 6 6 6c.15 0 .298-.01.444-.029.21-.028.418-.063.626-.104L15 15.5l-2.5-2.923c-.15-.028-.298-.063-.444-.104C11.91 12.446 11.75 12.446 11.5 12.5a.5.5 0 01-.5-.5V8.5a.5.5 0 01.5-.5z"></path></svg>
+                    <p class="font-semibold text-gray-800 dark:text-gray-200">Cloud</p>
                 </div>
-                <!-- Skill Category: Tools -->
-                <div class="bg-white dark:bg-gray-700 p-6 rounded-lg shadow-md border border-gray-300 dark:border-gray-600 transition-all duration-300 hover:scale-105">
-                    <h4 class="font-bold text-lg mb-2 text-indigo-600">Tools & Frameworks</h4>
-                    <ul class="text-sm text-gray-700 dark:text-gray-300 space-y-1">
-                        <li>Git, GitHub</li>
-                        <li>Docker</li>
-                        <li>React, Node.js</li>
-                        <li>Linux</li>
-                    </ul>
+                <!-- JavaScript -->
+                <div class="flex flex-col items-center bg-gray-100 dark:bg-gray-700 p-6 rounded-xl shadow-md transition-all duration-300 hover:scale-105 hover:bg-purple-50 dark:hover:bg-purple-900">
+                    <svg class="w-12 h-12 text-purple-600 dark:text-purple-400 mb-4" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2a10 10 0 100 20 10 10 0 000-20zM12 4a8 8 0 110 16 8 8 0 010-16zm-1 2a.5.5 0 01.5.5v1a.5.5 0 01-1 0v-1a.5.5 0 01.5-.5zm0 3a.5.5 0 01.5.5v1a.5.5 0 01-1 0v-1a.5.5 0 01.5-.5zm0 3a.5.5 0 01.5.5v1a.5.5 0 01-1 0v-1a.5.5 0 01.5-.5zm0 3a.5.5 0 01.5.5v1a.5.5 0 01-1 0v-1a.5.5 0 01.5-.5zm2 0a.5.5 0 01.5.5v1a.5.5 0 01-1 0v-1a.5.5 0 01.5-.5zM13 12a.5.5 0 01.5.5v1a.5.5 0 01-1 0v-1a.5.5 0 01.5-.5zM13 9a.5.5 0 01.5.5v1a.5.5 0 01-1 0v-1a.5.5 0 01.5-.5zM13 6a.5.5 0 01.5.5v1a.5.5 0 01-1 0v-1a.5.5 0 01.5-.5z"></path></svg>
+                    <p class="font-semibold text-gray-800 dark:text-gray-200">JavaScript</p>
+                </div>
+                <!-- Docker -->
+                <div class="flex flex-col items-center bg-gray-100 dark:bg-gray-700 p-6 rounded-xl shadow-md transition-all duration-300 hover:scale-105 hover:bg-purple-50 dark:hover:bg-purple-900">
+                    <svg class="w-12 h-12 text-purple-600 dark:text-purple-400 mb-4" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2c-4.418 0-8 3.582-8 8s3.582 8 8 8c.328 0 .653-.024.975-.072L15 19.5l3 3.5v-7.5l-3-3.5c-.328-.024-.653-.072-.975-.072zM12 4c-3.313 0-6 2.687-6 6s2.687 6 6 6c.15 0 .298-.01.444-.029.21-.028.418-.063.626-.104L15 15.5l-2.5-2.923c-.15-.028-.298-.063-.444-.104C11.91 12.446 11.75 12.446 11.5 12.5a.5.5 0 01-.5-.5V8.5a.5.5 0 01.5-.5z"></path></svg>
+                    <p class="font-semibold text-gray-800 dark:text-gray-200">Docker</p>
+                </div>
+                <!-- CI/CD -->
+                <div class="flex flex-col items-center bg-gray-100 dark:bg-gray-700 p-6 rounded-xl shadow-md transition-all duration-300 hover:scale-105 hover:bg-purple-50 dark:hover:bg-purple-900">
+                    <svg class="w-12 h-12 text-purple-600 dark:text-purple-400 mb-4" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2c-4.418 0-8 3.582-8 8s3.582 8 8 8c.328 0 .653-.024.975-.072L15 19.5l3 3.5v-7.5l-3-3.5c-.328-.024-.653-.072-.975-.072zM12 4c-3.313 0-6 2.687-6 6s2.687 6 6 6c.15 0 .298-.01.444-.029.21-.028.418-.063.626-.104L15 15.5l-2.5-2.923c-.15-.028-.298-.063-.444-.104C11.91 12.446 11.75 12.446 11.5 12.5a.5.5 0 01-.5-.5V8.5a.5.5 0 01.5-.5z"></path></svg>
+                    <p class="font-semibold text-gray-800 dark:text-gray-200">CI/CD</p>
                 </div>
             </div>
         </section>
 
         <!-- Contact Section -->
         <section id="contact" class="py-16">
-            <h2 class="text-3xl font-bold text-center mb-12 text-gray-900 dark:text-gray-100">Get in Touch</h2>
-            <div class="bg-white dark:bg-gray-800 p-8 md:p-12 rounded-lg shadow-lg max-w-2xl mx-auto border border-gray-200 dark:border-gray-700">
+            <h2 class="text-3xl font-bold text-center mb-12 text-gradient">Get in Touch</h2>
+            <div class="bg-white dark:bg-gray-800 p-8 md:p-12 rounded-lg shadow-2xl max-w-2xl mx-auto border border-gray-200 dark:border-gray-700">
                 <form class="space-y-6">
                     <div>
                         <label for="name" class="block text-sm font-medium text-gray-700 dark:text-gray-300">Name</label>
-                        <input type="text" id="name" name="name" class="mt-1 block w-full px-4 py-2 rounded-md border-gray-300 dark:border-gray-600 shadow-sm focus:border-indigo-500 focus:ring-indigo-500 bg-gray-50 dark:bg-gray-700 text-gray-900 dark:text-gray-100">
+                        <input type="text" id="name" name="name" class="mt-1 block w-full px-4 py-2 rounded-md border-gray-300 dark:border-gray-600 shadow-sm focus:border-purple-500 focus:ring-purple-500 bg-gray-50 dark:bg-gray-700 text-gray-900 dark:text-gray-100">
                     </div>
                     <div>
                         <label for="email" class="block text-sm font-medium text-gray-700 dark:text-gray-300">Email</label>
-                        <input type="email" id="email" name="email" class="mt-1 block w-full px-4 py-2 rounded-md border-gray-300 dark:border-gray-600 shadow-sm focus:border-indigo-500 focus:ring-indigo-500 bg-gray-50 dark:bg-gray-700 text-gray-900 dark:text-gray-100">
+                        <input type="email" id="email" name="email" class="mt-1 block w-full px-4 py-2 rounded-md border-gray-300 dark:border-gray-600 shadow-sm focus:border-purple-500 focus:ring-purple-500 bg-gray-50 dark:bg-gray-700 text-gray-900 dark:text-gray-100">
                     </div>
                     <div>
                         <label for="message" class="block text-sm font-medium text-gray-700 dark:text-gray-300">Message</label>
-                        <textarea id="message" name="message" rows="4" class="mt-1 block w-full px-4 py-2 rounded-md border-gray-300 dark:border-gray-600 shadow-sm focus:border-indigo-500 focus:ring-indigo-500 bg-gray-50 dark:bg-gray-700 text-gray-900 dark:text-gray-100"></textarea>
+                        <textarea id="message" name="message" rows="4" class="mt-1 block w-full px-4 py-2 rounded-md border-gray-300 dark:border-gray-600 shadow-sm focus:border-purple-500 focus:ring-purple-500 bg-gray-50 dark:bg-gray-700 text-gray-900 dark:text-gray-100"></textarea>
                     </div>
                     <div>
-                        <button type="submit" class="w-full px-4 py-2 rounded-md bg-indigo-600 text-white font-semibold shadow-md hover:bg-indigo-700 transition-colors duration-300">
+                        <button type="submit" class="w-full px-4 py-2 rounded-md bg-purple-600 text-white font-semibold shadow-xl hover:bg-purple-700 transition-colors duration-300">
                             Send Message
                         </button>
                     </div>
@@ -161,7 +164,7 @@
     </main>
 
     <!-- Footer -->
-    <footer class="bg-gray-900 text-white py-6">
+    <footer class="bg-gray-900 text-white py-6 dark:bg-gray-950">
         <div class="container mx-auto text-center text-sm">
             <p>&copy; 2024 Joswin Davis. All rights reserved.</p>
         </div>
@@ -185,12 +188,42 @@
             const formData = new FormData(contactForm);
             const formObject = Object.fromEntries(formData.entries());
             console.log('Form submitted:', formObject);
-            // In a real application, you would send this data to a server
             const messageContainer = document.createElement('div');
             messageContainer.textContent = 'Thank you for your message! I will get back to you soon.';
             messageContainer.className = 'mt-4 text-center text-green-600 font-medium';
             contactForm.appendChild(messageContainer);
             contactForm.reset();
+        });
+
+        // Dark/Light mode toggle
+        const themeToggle = document.getElementById('theme-toggle');
+        const moonIcon = document.getElementById('moon-icon');
+        const sunIcon = document.getElementById('sun-icon');
+        const htmlElement = document.documentElement;
+
+        // Check for saved theme preference in localStorage
+        const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+        if (localStorage.getItem('theme') === 'dark' || (!localStorage.getItem('theme') && prefersDark)) {
+            htmlElement.classList.add('dark');
+            moonIcon.classList.remove('hidden');
+            sunIcon.classList.add('hidden');
+        } else {
+            htmlElement.classList.remove('dark');
+            moonIcon.classList.add('hidden');
+            sunIcon.classList.remove('hidden');
+        }
+
+        themeToggle.addEventListener('click', () => {
+            htmlElement.classList.toggle('dark');
+            if (htmlElement.classList.contains('dark')) {
+                localStorage.setItem('theme', 'dark');
+                moonIcon.classList.remove('hidden');
+                sunIcon.classList.add('hidden');
+            } else {
+                localStorage.setItem('theme', 'light');
+                moonIcon.classList.add('hidden');
+                sunIcon.classList.remove('hidden');
+            }
         });
     </script>
 </body>
