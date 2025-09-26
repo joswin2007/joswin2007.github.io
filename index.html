@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Joswin Davis - Portfolio</title>
+    <!-- Tailwind CSS CDN for styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Inter font from Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f3f4f6;
+            color: #1f2937;
+        }
+    </style>
+</head>
+<body class="bg-gray-100 dark:bg-gray-900 text-gray-900 dark:text-gray-100 transition-colors duration-300">
+
+    <!-- Header and Navigation -->
+    <header class="sticky top-0 z-50 bg-white/80 dark:bg-gray-800/80 backdrop-blur-md shadow-sm">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#about" class="text-xl font-bold text-gray-900 dark:text-gray-100">Joswin Davis</a>
+            <div class="flex space-x-4 md:space-x-8">
+                <a href="#experience" class="text-sm font-medium hover:text-indigo-600 transition-colors duration-200">Experience</a>
+                <a href="#skills" class="text-sm font-medium hover:text-indigo-600 transition-colors duration-200">Skills</a>
+                <a href="#contact" class="text-sm font-medium hover:text-indigo-600 transition-colors duration-200">Contact</a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container mx-auto px-6 py-12">
+
+        <!-- About Section -->
+        <section id="about" class="flex flex-col md:flex-row items-center justify-center min-h-[calc(100vh-8rem)] text-center md:text-left pt-20 md:pt-0">
+            <div class="md:w-1/2 md:pr-12">
+                <p class="text-sm uppercase font-semibold text-indigo-600 mb-2 tracking-wide">Hello, I'm Joswin Davis</p>
+                <h1 class="text-4xl md:text-5xl lg:text-6xl font-extrabold leading-tight text-gray-900 dark:text-gray-100 mb-4">
+                    Passionate <br>Software Developer
+                </h1>
+                <p class="text-base md:text-lg text-gray-600 dark:text-gray-400 mb-6 max-w-xl mx-auto md:mx-0">
+                    With 4 years of hands-on experience in various tech stacks, specializing in <span class="text-indigo-600 font-semibold">cybersecurity</span> and <span class="text-indigo-600 font-semibold">cloud</span> solutions. I'm from Anthikad and I love building robust and scalable applications.
+                </p>
+                <div class="flex justify-center md:justify-start space-x-4">
+                    <a href="#contact" class="px-6 py-3 rounded-full bg-indigo-600 text-white font-semibold shadow-md hover:bg-indigo-700 transition-colors duration-300">
+                        Get in Touch
+                    </a>
+                    <a href="#" class="px-6 py-3 rounded-full border-2 border-indigo-600 text-indigo-600 font-semibold hover:bg-indigo-600 hover:text-white transition-colors duration-300">
+                        Download CV
+                    </a>
+                </div>
+            </div>
+            <div class="mt-8 md:mt-0 md:w-1/2 flex justify-center md:justify-end">
+                <img src="https://placehold.co/400x400/312e81/ffffff?text=JD" alt="Joswin Davis" class="rounded-full w-48 h-48 md:w-64 md:h-64 object-cover shadow-lg transform hover:scale-105 transition-transform duration-300 border-4 border-indigo-600">
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section id="experience" class="py-16">
+            <h2 class="text-3xl font-bold text-center mb-12 text-gray-900 dark:text-gray-100">My Experience</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <!-- Mock Project 1: Cloud Security -->
+                <div class="bg-white dark:bg-gray-800 p-8 rounded-lg shadow-lg border border-gray-200 dark:border-gray-700 hover:shadow-xl transition-shadow duration-300">
+                    <h3 class="text-xl font-bold text-indigo-600 mb-2">Cloud Security Platform</h3>
+                    <p class="text-sm text-gray-500 dark:text-gray-400 mb-4">Project | 2023 - Present</p>
+                    <p class="text-gray-700 dark:text-gray-300">
+                        Developed a comprehensive cloud security monitoring and response platform for AWS and Azure.
+                        Implemented automated vulnerability scanning and threat detection using serverless architectures.
+                        This project involved extensive use of cloud APIs and security-as-code principles.
+                    </p>
+                </div>
+                <!-- Mock Project 2: Cybersecurity -->
+                <div class="bg-white dark:bg-gray-800 p-8 rounded-lg shadow-lg border border-gray-200 dark:border-gray-700 hover:shadow-xl transition-shadow duration-300">
+                    <h3 class="text-xl font-bold text-indigo-600 mb-2">Data Encryption Toolkit</h3>
+                    <p class="text-sm text-gray-500 dark:text-gray-400 mb-4">Project | 2021 - 2023</p>
+                    <p class="text-gray-700 dark:text-gray-300">
+                        Engineered a secure data encryption toolkit for enterprise applications.
+                        Designed and implemented end-to-end encryption protocols and key management systems.
+                        Focused on compliance with industry standards and ensuring data integrity.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="py-16 bg-gray-200 dark:bg-gray-800 rounded-lg">
+            <h2 class="text-3xl font-bold text-center mb-12 text-gray-900 dark:text-gray-100">Technical Skills</h2>
+            <div class="flex flex-wrap justify-center gap-4 md:gap-8 max-w-4xl mx-auto">
+                <!-- Skill Category: Languages -->
+                <div class="bg-white dark:bg-gray-700 p-6 rounded-lg shadow-md border border-gray-300 dark:border-gray-600 transition-all duration-300 hover:scale-105">
+                    <h4 class="font-bold text-lg mb-2 text-indigo-600">Languages</h4>
+                    <ul class="text-sm text-gray-700 dark:text-gray-300 space-y-1">
+                        <li>Python</li>
+                        <li>JavaScript</li>
+                        <li>Java</li>
+                        <li>SQL</li>
+                    </ul>
+                </div>
+                <!-- Skill Category: Cloud -->
+                <div class="bg-white dark:bg-gray-700 p-6 rounded-lg shadow-md border border-gray-300 dark:border-gray-600 transition-all duration-300 hover:scale-105">
+                    <h4 class="font-bold text-lg mb-2 text-indigo-600">Cloud</h4>
+                    <ul class="text-sm text-gray-700 dark:text-gray-300 space-y-1">
+                        <li>AWS (S3, Lambda, EC2)</li>
+                        <li>Azure</li>
+                        <li>Cloud Security</li>
+                        <li>CI/CD</li>
+                    </ul>
+                </div>
+                <!-- Skill Category: Cybersecurity -->
+                <div class="bg-white dark:bg-gray-700 p-6 rounded-lg shadow-md border border-gray-300 dark:border-gray-600 transition-all duration-300 hover:scale-105">
+                    <h4 class="font-bold text-lg mb-2 text-indigo-600">Cybersecurity</h4>
+                    <ul class="text-sm text-gray-700 dark:text-gray-300 space-y-1">
+                        <li>Data Encryption</li>
+                        <li>Threat Detection</li>
+                        <li>Vulnerability Scanning</li>
+                        <li>Network Security</li>
+                    </ul>
+                </div>
+                <!-- Skill Category: Tools -->
+                <div class="bg-white dark:bg-gray-700 p-6 rounded-lg shadow-md border border-gray-300 dark:border-gray-600 transition-all duration-300 hover:scale-105">
+                    <h4 class="font-bold text-lg mb-2 text-indigo-600">Tools & Frameworks</h4>
+                    <ul class="text-sm text-gray-700 dark:text-gray-300 space-y-1">
+                        <li>Git, GitHub</li>
+                        <li>Docker</li>
+                        <li>React, Node.js</li>
+                        <li>Linux</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="py-16">
+            <h2 class="text-3xl font-bold text-center mb-12 text-gray-900 dark:text-gray-100">Get in Touch</h2>
+            <div class="bg-white dark:bg-gray-800 p-8 md:p-12 rounded-lg shadow-lg max-w-2xl mx-auto border border-gray-200 dark:border-gray-700">
+                <form class="space-y-6">
+                    <div>
+                        <label for="name" class="block text-sm font-medium text-gray-700 dark:text-gray-300">Name</label>
+                        <input type="text" id="name" name="name" class="mt-1 block w-full px-4 py-2 rounded-md border-gray-300 dark:border-gray-600 shadow-sm focus:border-indigo-500 focus:ring-indigo-500 bg-gray-50 dark:bg-gray-700 text-gray-900 dark:text-gray-100">
+                    </div>
+                    <div>
+                        <label for="email" class="block text-sm font-medium text-gray-700 dark:text-gray-300">Email</label>
+                        <input type="email" id="email" name="email" class="mt-1 block w-full px-4 py-2 rounded-md border-gray-300 dark:border-gray-600 shadow-sm focus:border-indigo-500 focus:ring-indigo-500 bg-gray-50 dark:bg-gray-700 text-gray-900 dark:text-gray-100">
+                    </div>
+                    <div>
+                        <label for="message" class="block text-sm font-medium text-gray-700 dark:text-gray-300">Message</label>
+                        <textarea id="message" name="message" rows="4" class="mt-1 block w-full px-4 py-2 rounded-md border-gray-300 dark:border-gray-600 shadow-sm focus:border-indigo-500 focus:ring-indigo-500 bg-gray-50 dark:bg-gray-700 text-gray-900 dark:text-gray-100"></textarea>
+                    </div>
+                    <div>
+                        <button type="submit" class="w-full px-4 py-2 rounded-md bg-indigo-600 text-white font-semibold shadow-md hover:bg-indigo-700 transition-colors duration-300">
+                            Send Message
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-6">
+        <div class="container mx-auto text-center text-sm">
+            <p>&copy; 2024 Joswin Davis. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Simple form submission handler (no backend)
+        const contactForm = document.querySelector('#contact form');
+        contactForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            const formData = new FormData(contactForm);
+            const formObject = Object.fromEntries(formData.entries());
+            console.log('Form submitted:', formObject);
+            // In a real application, you would send this data to a server
+            const messageContainer = document.createElement('div');
+            messageContainer.textContent = 'Thank you for your message! I will get back to you soon.';
+            messageContainer.className = 'mt-4 text-center text-green-600 font-medium';
+            contactForm.appendChild(messageContainer);
+            contactForm.reset();
+        });
+    </script>
+</body>
+</html>
